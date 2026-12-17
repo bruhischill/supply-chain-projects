@@ -4,6 +4,10 @@
 
 ![From challenge to answer](flow.svg)
 
+## In plain words
+
+A factory floor is a puzzle of machines, storage and walkways. Where things sit decides how far parts have to travel, and every extra step costs time and money. This project compares three ways to arrange a new factory and checks which one still works as orders grow over five years.
+
 ## The challenge
 
 FeMoaSa is building a new production facility dedicated to one client and has to decide how to organize it. A functional layout groups machines by type, a fractal layout repeats small mixed cells, and a part based layout gives each part its own line. Demand ramps up over a 5 year horizon, with more parts and more process time needed each year, so the layout has to work in year 1 and still make sense in year 5.

@@ -4,6 +4,10 @@
 
 ![From challenge to answer](flow.svg)
 
+## In plain words
+
+Think of a city's water pipes. When one bursts, water is wasted and streets flood, and the sooner it is found the better. A sensor can spot a burst, but each one is expensive and only senses the pipes near it. This project works out the cheapest way to place sensors so bursts get caught: first the fewest sensors that watch every pipe, then the best spots when there is only money for a few.
+
 ## The challenge
 
 A water distribution network has 1,123 pipes, and a burst in any of them needs to be caught. Pressure sensors can go at candidate locations, and each location detects a known set of pipes. Every sensor costs money, and each pipe bursts independently with a probability of 0.1.

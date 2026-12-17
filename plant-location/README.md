@@ -4,6 +4,10 @@
 
 ![From challenge to answer](flow.svg)
 
+## In plain words
+
+A company that sells wipes and ointment across the US has to decide where to make them. One big plant is cheap to run but ships goods a long way. Many plants ship short distances but cost more to run. This project finds the cheapest mix of plants, and tests whether the answer changes when conditions change.
+
 ## The challenge
 
 CoolWipes has a plant in Chicago and is deciding whether to add production lines in Princeton, Atlanta and Los Angeles. It makes two product lines, wipes and ointment, and each has its own fixed cost, variable cost and capacity. Demand comes from six US zones and has to be met at the lowest total of fixed, variable and transport cost.

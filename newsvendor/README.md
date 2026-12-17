@@ -4,6 +4,10 @@
 
 ![From challenge to answer](flow.svg)
 
+## In plain words
+
+Picture a street vendor who must buy all the newspapers before the day starts. A fireworks shop is in the same spot, because most sales happen in the one week around July 4th. Order too many and boxes are left over. Order too few and sales are lost. This project finds the best order size using the odds of different demand levels, and checks how price, refunds and discounts change the answer.
+
 ## The challenge
 
 SparkFire is a seasonal fireworks retailer. It has to decide how many firecracker sets to order before the single July 4th selling week, and demand is uncertain. Unsold boxes can be returned for a partial refund, and the selling price, the refund fraction and promotional discounts are all levers the retailer can pull.

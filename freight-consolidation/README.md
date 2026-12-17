@@ -4,6 +4,10 @@
 
 ![From challenge to answer](flow.svg)
 
+## In plain words
+
+Trucks charge for the space, whether it is full or not. Many shipments, called less than truckload or LTL, go out in a partly empty truck even though other shipments are heading the same way. This project finds which shipments could share a truck, so fewer trucks run half empty.
+
 ## The challenge
 
 A cold storage logistics provider ships many less than truckload (LTL) loads, and each one pays for a truck that is partly empty. Some of those loads could travel together.

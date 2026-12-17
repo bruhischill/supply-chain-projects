@@ -4,6 +4,10 @@
 
 ![From challenge to answer](flow.svg)
 
+## In plain words
+
+A phone company makes its phones in several countries. Where each phone is made changes what it costs to build, to ship and to pay in import tax, called duty. This project decides which factories to keep open and which to close, and how much each should ship to each market, so every customer is served at the lowest total cost. It also asks what happens if one factory has to shut down.
+
 ## The challenge
 
 A global phone manufacturer runs plants across 7 regions: North America, South America, the EU, non EU Europe, Japan, the rest of Asia and Africa. It sells two product lines, and each plant has its own fixed cost, variable cost and capacity. Shipping a unit from a plant to a market costs a transport rate for that pair of regions, and a cross region shipment also pays import duty on top of fixed, variable and transport cost.

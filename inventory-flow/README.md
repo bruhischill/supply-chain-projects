@@ -4,6 +4,10 @@
 
 ![From challenge to answer](flow.svg)
 
+## In plain words
+
+Shipping goods in full trailers is cheaper per item, but the goods have to wait until a trailer is full, and then they pile up when it arrives. This project shows, with simple pictures, how much stock sits in the pipeline and how long goods wait because of batching, so the hidden cost of full trailers becomes visible.
+
 ## The challenge
 
 A distribution center moves 40 pallets a week, and each pallet spends about 3.5 days in the pipeline between supplier and destination. Trailers carry 26 pallets, so shipping in full trailers is cheaper per pallet.

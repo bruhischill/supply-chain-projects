@@ -4,6 +4,10 @@
 
 ![From challenge to answer](flow.svg)
 
+## In plain words
+
+You know the wall of lockers where you collect a parcel at a store or an apartment building. Someone has to decide how many lockers to install, in which sizes, before they know how many parcels will turn up. Too many and money is wasted on empty boxes. Too few and parcels get turned away. This project decides how much to build permanently and how much to rent only when it gets busy.
+
 ## The challenge
 
 EasyNode is designing a smart parcel locker bank with four locker sizes: small, medium, large and extra large. It can build from 6 candidate tower types, modular and fixed storage variants, and each costs a different amount and holds a different mix of sizes.
