@@ -6,7 +6,9 @@
 
 ## The challenge
 
-Serve six US zones with two products. More plants cut shipping cost but add fixed cost.
+CoolWipes has a plant in Chicago and is deciding whether to add production lines in Princeton, Atlanta and Los Angeles. It makes two product lines, wipes and ointment, and each has its own fixed cost, variable cost and capacity. Demand comes from six US zones and has to be met at the lowest total of fixed, variable and transport cost.
+
+More plants cut shipping cost but add fixed cost, so the right answer depends on volume. The network is then tested again under different scenarios to see how the best answer changes.
 
 ## The model
 

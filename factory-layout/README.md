@@ -6,7 +6,9 @@
 
 ## The challenge
 
-How many machines, how much storage, and where does each thing go so parts travel as little as possible?
+FeMoaSa is building a new production facility dedicated to one client and has to decide how to organize it. A functional layout groups machines by type, a fractal layout repeats small mixed cells, and a part based layout gives each part its own line. Demand ramps up over a 5 year horizon, with more parts and more process time needed each year, so the layout has to work in year 1 and still make sense in year 5.
+
+The team of six first sized machine capacity and finished goods storage for year 1. Then it built capacity, material flow and cost models for each layout, and followed how each one changes as demand grows from year 2 to year 5.
 
 ## The model
 

@@ -6,7 +6,9 @@
 
 ## The challenge
 
-The order is placed before the season. Too little loses sales, too much is left on the shelf.
+SparkFire is a seasonal fireworks retailer. It has to decide how many firecracker sets to order before the single July 4th selling week, and demand is uncertain. Unsold boxes can be returned for a partial refund, and the selling price, the refund fraction and promotional discounts are all levers the retailer can pull.
+
+The challenge is how many units to order, and how each lever shifts the right answer.
 
 ## The model
 

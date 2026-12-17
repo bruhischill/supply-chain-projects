@@ -6,7 +6,9 @@
 
 ## The challenge
 
-Build too many lockers and they sit empty. Build too few and parcels get rejected. Demand changes by size and by season.
+EasyNode is designing a smart parcel locker bank with four locker sizes: small, medium, large and extra large. It can build from 6 candidate tower types, modular and fixed storage variants, and each costs a different amount and holds a different mix of sizes.
+
+Build too many lockers and they sit empty. Build too few and parcels get rejected. So the permanent foundation is sized to the 25th percentile of demand for each locker size, and spikes above that are covered by leasing extra towers. The challenge is which foundation to build, and how many towers to lease in a period when demand goes above it, at the lowest total cost.
 
 ## The model
 

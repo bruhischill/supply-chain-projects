@@ -6,7 +6,9 @@
 
 ## The challenge
 
-A water network has 1,123 pipes. A burst is only caught if a sensor is close enough, and every sensor costs money.
+A water distribution network has 1,123 pipes, and a burst in any of them needs to be caught. Pressure sensors can go at candidate locations, and each location detects a known set of pipes. Every sensor costs money, and each pipe bursts independently with a probability of 0.1.
+
+Two questions came out of it. First, what is the fewest sensors that guarantees every possible burst is detected? Second, if the budget is fixed at b sensors, where should they go to catch as many bursts as expected?
 
 ## The model
 

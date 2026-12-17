@@ -6,7 +6,9 @@
 
 ## The challenge
 
-Full trailers are cheaper to ship, but goods wait to fill them and pile up after they arrive.
+A distribution center moves 40 pallets a week, and each pallet spends about 3.5 days in the pipeline between supplier and destination. Trailers carry 26 pallets, so shipping in full trailers is cheaper per pallet.
+
+The catch is that goods wait to fill a trailer and then pile up once it arrives. The challenge is to see what that batching really does to the inventory in the pipeline and to the time each pallet waits, compared with a steady continuous flow.
 
 ## The model
 

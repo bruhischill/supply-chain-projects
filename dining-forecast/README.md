@@ -6,7 +6,9 @@
 
 ## The challenge
 
-In buffet dining nobody rings up a sale, so there is no record of what was eaten.
+Georgia Tech's dining operations had no systematic way to forecast demand, which led to food waste and inefficient use of resources across 6 facilities. In buffet dining nobody rings up a sale, so there is no record of what was eaten. The only signals are the weight of food prepared and the weight left over.
+
+The challenge was to build a forecast anyway, predicting next day consumption for each facility, and to find where the operation could save.
 
 ## The model
 
@@ -20,6 +22,9 @@ forecast  next day consumption per facility
 - 6 facilities.
 - 12% MAPE (average forecast error).
 - 14% less food waste, $180K saved.
-- Operational data is confidential and not included.
+
+## Code
+
+This was company proprietary work.
 
 [← All projects](../README.md)
